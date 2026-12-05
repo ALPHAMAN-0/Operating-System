@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Obsidian app settings
+.obsidian/
+
+# Secrets (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
